@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+header {
+    background-color: black;
+    width: 100%;
+    height: 160px;
+    color: #e7bc47;
+    padding: 0px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 30px;
+}
+
+h1 {
+    margin-left: 120px;
+}
+
+.Logo {
+    display: flex;
+    align-items: center;
+}
+
+.image {
+    width: 240px;
+    height: 180px;
+}
+
+.box1 {
+    width: 100%;
+    height: 80px;
+    background-color: #e7bc47;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+
+.container {
+    width: 100%;
+    height: 585px;
+    background-color: #e7bc47;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+
+}
+
+.container>div {
+    background-color: aliceblue;
+    border: 2px solid black;
+    font-size: 20px;
+    text-align: center;
+    height: 250px;
+    width: 100%;
+    text-align: left;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.img1 {
+    background-image: url(/images/img1.webp);
+}
+
+.img2 {
+    background-image: url(/images/img2.webp);
+}
+
+.img3 {
+    background-image: url(/images/img3.webp);
+}
+
+.img4 {
+    background-image: url(/images/img4.webp);
+}
+
+.img5 {
+    background-image: url(/images/img5.webp);
+}
+
+.img6 {
+    background-image: url(/images/img6.webp);
+}
